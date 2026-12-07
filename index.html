@@ -200,6 +200,35 @@
 
     <div class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-6" id="projectGrid">
 
+      <!-- DEBAI (HackRPI 2026), full-width feature card -->
+      <article class="card reveal md:col-span-2 md:flex-row lg:col-span-6" id="p-debai" data-tags="js live" data-title="DEBAI (HackRPI 2026)">
+        <div class="card-media md:w-1/2 md:shrink-0 md:border-b-0 md:border-r">
+          <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>debai-five.vercel.app</span></div>
+          <img class="aspect-[16/9] object-top md:h-full" src="./assets/img/projects/debai-1280.webp"
+               srcset="./assets/img/projects/debai-640.webp 640w, ./assets/img/projects/debai-1280.webp 1280w"
+               sizes="(min-width: 768px) 50vw, 100vw"
+               width="1280" height="720" loading="lazy" decoding="async"
+               alt="DEBAI's mission setup screen: an AI rocket on the left, your rocket on the right, and in the middle a debate topic field, a For or Against choice, and Easy, Medium or Hard opponents." />
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="mb-3 flex flex-wrap gap-2"><span class="badge badge-live">Live on Vercel</span><span class="badge badge-team">HackRPI 2026</span></div>
+          <h3 class="font-display text-2xl font-bold tracking-tight">DEB“AI”</h3>
+          <p class="mt-2 text-[15px] leading-relaxed text-muted-foreground">
+            A debate trainer built for HackRPI 2026, where better arguments fly your rocket farther. You argue by voice or text against a Gemini
+            opponent that talks back, and can cut you off if you stall. A separate judge scores each turn on claim, evidence, rebuttal, relevance
+            and confidence. To keep polish from winning, it first boils each argument down to neutral points, then judges twice with the speakers
+            swapped and averages the scores. Those scores set your rocket's speed on the way to the Moon, Mars, Jupiter or Saturn.
+          </p>
+          <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Built with">
+            <li class="tag">TypeScript</li><li class="tag">Next.js</li><li class="tag">React</li><li class="tag">Gemini API</li><li class="tag">Fish Audio</li><li class="tag">Tailwind CSS</li><li class="tag">Vercel</li>
+          </ul>
+          <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-1 pt-6">
+            <a class="link-arrow" href="https://debai-five.vercel.app/" target="_blank" rel="noopener noreferrer">Play the demo <svg><use href="#i-arrow"/></svg></a>
+            <a class="link-arrow text-muted-foreground" href="https://github.com/potat4190/DEBAI" target="_blank" rel="noopener noreferrer" aria-label="DEBAI source code on GitHub">Source <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
       <!-- KNOWN -->
       <article class="card reveal lg:col-span-3" id="p-known" data-tags="js live" data-title="KNOWN (Gloo AI Hackathon)">
         <div class="card-media">
@@ -285,7 +314,7 @@
                alt="Ainos home screen with worship playlists like Daily Worship Mix and Morning Devotional, and a Now playing panel showing the stream at 353 kbps with loudness normalized from -10 LUFS." />
         </div>
         <div class="flex flex-1 flex-col p-6">
-          <div class="mb-3 flex flex-wrap gap-2"><span class="badge badge-live">Live on Vercel</span></div>
+          <div class="mb-3 flex flex-wrap gap-2"><span class="badge">In development</span></div>
           <h3 class="font-display text-2xl font-bold tracking-tight">Ainos</h3>
           <p class="mt-2 text-[15px] leading-relaxed text-muted-foreground">
             A streaming app for Christian worship music, named after the Greek word for praise. It works the way a big streaming service does:
@@ -296,7 +325,7 @@
             <li class="tag">JavaScript</li><li class="tag">Node.js</li><li class="tag">SQLite</li><li class="tag">Supabase Postgres</li><li class="tag">Server-Sent Events</li><li class="tag">Vercel</li>
           </ul>
           <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-1 pt-6">
-            <a class="link-arrow" href="https://ainos-liard.vercel.app/" target="_blank" rel="noopener noreferrer">Open the app <svg><use href="#i-arrow"/></svg></a>
+            <a class="link-arrow" href="https://ainos-liard.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Preview Ainos, still in development">Preview <svg><use href="#i-arrow"/></svg></a>
             <a class="link-arrow text-muted-foreground" href="https://github.com/potat4190/Ainos" target="_blank" rel="noopener noreferrer" aria-label="Ainos source code on GitHub">Source <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
